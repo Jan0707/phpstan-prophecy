@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "eae6d3eaae249758cd47df20c589da69",
+    "content-hash": "32eacc34f8f601511630924bc5af2a9f",
     "packages": [
         {
             "name": "phpstan/phpstan",
@@ -797,37 +797,37 @@
         },
         {
             "name": "ergebnis/php-cs-fixer-config",
-            "version": "6.69.0",
+            "version": "6.69.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/ergebnis/php-cs-fixer-config.git",
-                "reference": "1ee99d066fdace5e29407ab93e07ec9725430a52"
+                "reference": "6912901be6ec86abe053578524ff72cacbaf8ef5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ergebnis/php-cs-fixer-config/zipball/1ee99d066fdace5e29407ab93e07ec9725430a52",
-                "reference": "1ee99d066fdace5e29407ab93e07ec9725430a52",
+                "url": "https://api.github.com/repos/ergebnis/php-cs-fixer-config/zipball/6912901be6ec86abe053578524ff72cacbaf8ef5",
+                "reference": "6912901be6ec86abe053578524ff72cacbaf8ef5",
                 "shasum": ""
             },
             "require": {
                 "erickskrauch/php-cs-fixer-custom-fixers": "~1.3.1",
                 "ext-filter": "*",
-                "friendsofphp/php-cs-fixer": "~3.95.32",
-                "kubawerlos/php-cs-fixer-custom-fixers": "~3.37.5",
+                "friendsofphp/php-cs-fixer": "~3.95.33",
+                "kubawerlos/php-cs-fixer-custom-fixers": "~3.37.6",
                 "php": "~7.4.0 || ~8.0.0 || ~8.1.0 || ~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0 || ~8.6.0 || ~8.7.0"
             },
             "require-dev": {
-                "ergebnis/composer-normalize": "^2.58.0",
-                "ergebnis/data-provider": "^3.8.0",
-                "ergebnis/license": "^2.10.0",
-                "ergebnis/phpstan-rules": "^2.18.0",
-                "ergebnis/phpunit-slow-test-detector": "^2.28.0",
+                "ergebnis/composer-normalize": "^2.59.0",
+                "ergebnis/data-provider": "^3.9.0",
+                "ergebnis/license": "^2.11.0",
+                "ergebnis/phpstan-rules": "^2.19.0",
+                "ergebnis/phpunit-slow-test-detector": "^2.29.0",
                 "ergebnis/rector-config": "~0.5.0",
                 "fakerphp/faker": "^1.24.1",
                 "phpstan/extension-installer": "^1.4.3",
                 "phpstan/phpstan": "^2.3.6",
                 "phpstan/phpstan-deprecation-rules": "^2.0.6",
-                "phpstan/phpstan-phpunit": "^2.1.5",
+                "phpstan/phpstan-phpunit": "^2.1.6",
                 "phpstan/phpstan-strict-rules": "^2.1.2",
                 "phpunit/phpunit": "^9.6.33",
                 "symfony/filesystem": "^5.4.56 || ^6.4.50 || ^7.4.23 || ^8.1.11",
@@ -866,7 +866,7 @@
                 "security": "https://github.com/ergebnis/php-cs-fixer-config/blob/main/.github/SECURITY.md",
                 "source": "https://github.com/ergebnis/php-cs-fixer-config"
             },
-            "time": "2026-12-02T09:36:24+00:00"
+            "time": "2026-12-06T15:59:42+00:00"
         },
         {
             "name": "erickskrauch/php-cs-fixer-custom-fixers",
